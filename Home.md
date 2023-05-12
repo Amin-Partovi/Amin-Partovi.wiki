@@ -1,8 +1,9 @@
-## Customizing Map Style and Marker Icon
+### Customizing Map Style and Marker Icon
 
 To customize the map style in your project, you can utilize the googleMapStyle array in the styles configuration of your map. Additionally, you have the option to use a custom icon for the map marker. Here's an example code snippet to help you get started:
 
-`  useEffect(() => {
+```tsx
+ useEffect(() => {
     const map = new window.google.maps.Map(ref.current as HTMLElement, {
       ...mapOptions,
       center,
@@ -14,7 +15,8 @@ To customize the map style in your project, you can utilize the googleMapStyle a
       map: map,
       icon: MapMarker(),
     });
-  });`
+  });
+```
 
 
 
@@ -22,7 +24,8 @@ You can find a wide variety of map styles from resources like [Styling Wizard](h
 
 To customize the marker icon, you can use the provided MapMarker function, which returns an object representing the icon configuration.
 
-`const MapMarker = () => {
+```tsx
+const MapMarker = () => {
   if (typeof window === "undefined") return;
   return {
     path: "m12.84 20.142-...",
@@ -35,6 +38,7 @@ To customize the marker icon, you can use the provided MapMarker function, which
   };
 };
 
-export default MapMarker;`
+export default MapMarker;
+```
 
 Don't forget to include the MapMarker configuration in the icon property of the Google Maps marker.
