@@ -46,6 +46,7 @@ Don't forget to include the MapMarker configuration in the icon property of the 
 The map controls allow users to interact with the map and access various features. You can customize the presence of controls on the map by setting boolean values for the following props:
 
 zoomControl: Enables the zoom control on the map.
+
 mapTypeControl: Enables the map type control for switching between different map types.
 scaleControl: Displays a scale bar on the map.
 streetViewControl: Enables the street view control for navigating street-level imagery.
