@@ -52,6 +52,7 @@ The map controls allow users to interact with the map and access various feature
 `panControl`: Enables the pan control for panning the map.  
 `rotateControl`: Enables the rotate control for rotating the map.  
 `fullscreenControl`: Enables the fullscreen control for expanding the map to fullscreen mode.  
+
 To create custom options, you can define an options object and add the desired controls as shown in the example below:  
 
 ```jsx
